@@ -4,6 +4,7 @@ import { Collection, Document as MongoDocument } from "mongodb";
 /**
  * Type definition for the input parameters required to initialize an
  * instance of the MongoDBStoreInput class.
+ * TEST comment to check push works.
  */
 export interface MongoDBStoreInput {
   collection: Collection<MongoDocument>;
